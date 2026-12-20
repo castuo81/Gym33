@@ -813,6 +813,7 @@ document.addEventListener("click",e=>{ const t=e.target.closest(".thumb"); if(t)
 /* ---------- HOY: modo entreno ---------- */
 const WK="gym_cea_wk"; let wk=null, pick=null;
 try{ wk=JSON.parse(localStorage.getItem(WK)||"null"); }catch(e){ wk=null; }
+if(wk&&DAYS[wk.dia]&&Array.isArray(wk.ex)){ DAYS[wk.dia].ex.forEach((e,i)=>{ const x=wk.ex[i]; if(x&&x.n!==e[0]&&!x.sets.some(s=>s.ok)){ x.n=e[0]; const n=parseInt(e[1])||x.sets.length; x.sets=Array.from({length:n},()=>({kg:"",r:"",ok:false})); } }); wkSave(); }
 function wkSave(){ try{ wk?localStorage.setItem(WK,JSON.stringify(wk)):localStorage.removeItem(WK); }catch(e){} }
 function lowRep(r){ const m=String(r).match(/\d+/); return m?m[0]:""; }
 function restFor(e){ if(e[5]==="core") return 45; const lo=+lowRep(e[2])||10; return lo<=8?150:90; }
