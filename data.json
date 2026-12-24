@@ -1,1 +1,1856 @@
-{"actualizado": "2026-12-05", "sesiones": [{"cardio": 6, "dia": "Libre", "duracion": 70, "ex": [{"done": true, "img": "img/mi/20261121_082620.jpg", "kgTxt": "Peso corporal (76,5 kg)", "n": "Hiperextensiones (lumbares y glúteo)", "nota": "Banco a 45°.", "s": [[76.5, 10], [76.5, 10], [76.5, 10], [76.5, 10]]}, {"done": true, "kgTxt": "Peso corporal (76,5 kg)", "n": "Dominadas", "nota": "En el vídeo pateas con las piernas al final de la serie. Piernas juntas y quietas, sin impulso; si no salen limpias, termina en la asistida.", "s": [[76.5, 12], [76.5, 12], [76.5, 12], [76.5, 12]]}, {"done": true, "img": "img/mi/20261121_083235.jpg", "kgTxt": "17,5 kg cada mancuerna", "n": "Press plano con mancuernas", "s": [[17.5, 10], [17.5, 10], [17.5, 10], [17.5, 10]]}, {"done": true, "img": "img/mi/20261121_084628.jpg", "kgTxt": "10 kg por lado", "n": "Sentadilla hack", "s": [[20, 10], [20, 10], [20, 10], [20, 10]]}, {"done": true, "img": "img/mi/20261121_085109.jpg", "kgTxt": "57 kg", "n": "Fondos de tríceps en máquina", "nota": "Sentado, espalda en el respaldo y codos pegados (Matrix).", "s": [[57, 10], [57, 10], [57, 10], [57, 10]]}, {"av": "rodillas", "done": true, "img": "img/mi/20261121_085722.jpg", "kgTxt": "Peso corporal (76,5 kg)", "n": "Elevación de rodillas en paralelas (abdomen)", "nota": "Suspendido con los brazos estirados, subiendo y flexionando las rodillas.", "s": [[76.5, 10], [76.5, 10], [76.5, 10], [76.5, 10]]}, {"done": true, "img": "img/mi/20261121_090226.jpg", "kgTxt": "Oblicuos", "n": "Plancha lateral", "s": [[0, 30], [0, 30], [0, 30], [0, 30]], "srTxt": "4 × 30 s por lado"}, {"done": true, "img": "img/rowing_stationary_0.jpg", "kgTxt": "28 paladas/min (≈ 2:36/500 m)", "n": "Remo ergómetro (cardio)", "s": [], "srTxt": "6 min · 1.150 m"}], "fecha": "2026-11-21", "id": "s20261121cea", "lugar": "CDM Cea Bermúdez", "notas": "Press a 20 kg si te sobra margen; hack a 15 kg por lado; remo ergómetro hasta 8–10 min a 22–24 paladas/min. Hoy hubo mucho empuje y poco tirón: añade remo sentado en polea.", "peso": 76.5, "rpe": 0, "tipo": "pesas", "titulo": "Sesión del sábado", "ts": 1795256700000}, {"id": "smwymqeuonvk2", "ts": 1795762678704, "tipo": "pesas", "fecha": "2026-11-27", "dia": "A", "titulo": "Día A", "lugar": "CDM Cea Bermúdez", "duracion": 60, "ex": [{"n": "Dominadas", "s": [[76.5, 12], [76.5, 12], [76.5, 12], [76.5, 12]], "done": true}, {"n": "Press plano con mancuernas", "s": [[17.5, 10], [17.5, 8], [17.5, 8], [17.5, 8]], "done": true}, {"n": "Sentadilla hack", "s": [[30, 8], [30, 8], [30, 8], [30, 8]], "done": true}, {"n": "Extensión de cuádriceps", "s": [[50, 12], [50, 12], [50, 12]], "done": true}, {"n": "Curl femoral sentado", "s": [[29.5, 10], [29.5, 10], [29.5, 10]], "done": true}, {"n": "Elevaciones laterales", "s": [[5, 12], [5, 12], [5, 12]], "done": true}, {"n": "Fondos en máquina asistida", "s": [[76.5, 8], [76.5, 10], [76.5, 8]], "done": true}, {"n": "Plancha", "s": [[76.5, 40], [76.5, 40], [76.5, 40]], "done": true}, {"n": "Plancha lateral", "s": [[76.5, 30], [76.5, 30], [76.5, 30]], "done": true}, {"n": "Crunch en polea", "s": [[14, 12], [14, 12], [14, 12]], "done": true}], "cardio": 0, "peso": 0, "rpe": 0, "notas": ""}, {"id": "smxa6u33zdav6", "ts": 1796461570367, "tipo": "pesas", "fecha": "2026-12-05", "dia": "B", "titulo": "Día B", "lugar": "CDM Cea Bermúdez", "duracion": 81, "ex": [{"n": "Dominadas", "s": [[76.5, 12], [76.5, 12], [76.5, 12]], "done": false}, {"n": "Press de hombro en máquina", "s": [[29, 8], [29, 8], [29, 8], [29, 8]], "done": true}, {"n": "Pull-through en polea", "s": [[6.5, 12], [6.5, 12], [6.5, 12]], "done": true}, {"n": "Prensa de piernas", "s": [[70, 10], [70, 10], [70, 10]], "done": true}, {"n": "Remo con mancuerna a una mano", "s": [[7.5, 10], [10, 10], [12.5, 10]], "done": true}, {"n": "Curl martillo", "s": [[7.5, 10], [7.5, 10], [7.5, 10]], "done": true}, {"n": "Gemelos sentado en máquina", "s": [[30, 12], [30, 12], [30, 12]], "done": true}, {"n": "Elevación de piernas colgado", "s": [[76.5, 10], [76.5, 10], [76.5, 10]], "done": true}, {"n": "Giros rusos con disco", "s": [[76.5, 12], [76.5, 12], [76.5, 12]], "done": true}, {"n": "Plancha", "s": [[76.5, 40], [76.5, 40]], "done": false}], "cardio": 0, "peso": 0, "rpe": 0, "notas": ""}]}
+{
+ "actualizado": "2026-12-24",
+ "sesiones": [
+  {
+   "cardio": 6,
+   "dia": "Libre",
+   "duracion": 70,
+   "ex": [
+    {
+     "done": true,
+     "img": "img/mi/20261121_082620.jpg",
+     "kgTxt": "Peso corporal (76,5 kg)",
+     "n": "Hiperextensiones (lumbares y glúteo)",
+     "nota": "Banco a 45°.",
+     "s": [
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ]
+     ]
+    },
+    {
+     "done": true,
+     "kgTxt": "Peso corporal (76,5 kg)",
+     "n": "Dominadas",
+     "nota": "En el vídeo pateas con las piernas al final de la serie. Piernas juntas y quietas, sin impulso; si no salen limpias, termina en la asistida.",
+     "s": [
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ]
+     ]
+    },
+    {
+     "done": true,
+     "img": "img/mi/20261121_083235.jpg",
+     "kgTxt": "17,5 kg cada mancuerna",
+     "n": "Press plano con mancuernas",
+     "s": [
+      [
+       17.5,
+       10
+      ],
+      [
+       17.5,
+       10
+      ],
+      [
+       17.5,
+       10
+      ],
+      [
+       17.5,
+       10
+      ]
+     ]
+    },
+    {
+     "done": true,
+     "img": "img/mi/20261121_084628.jpg",
+     "kgTxt": "10 kg por lado",
+     "n": "Sentadilla hack",
+     "s": [
+      [
+       20,
+       10
+      ],
+      [
+       20,
+       10
+      ],
+      [
+       20,
+       10
+      ],
+      [
+       20,
+       10
+      ]
+     ]
+    },
+    {
+     "done": true,
+     "img": "img/mi/20261121_085109.jpg",
+     "kgTxt": "57 kg",
+     "n": "Fondos de tríceps en máquina",
+     "nota": "Sentado, espalda en el respaldo y codos pegados (Matrix).",
+     "s": [
+      [
+       57,
+       10
+      ],
+      [
+       57,
+       10
+      ],
+      [
+       57,
+       10
+      ],
+      [
+       57,
+       10
+      ]
+     ]
+    },
+    {
+     "av": "rodillas",
+     "done": true,
+     "img": "img/mi/20261121_085722.jpg",
+     "kgTxt": "Peso corporal (76,5 kg)",
+     "n": "Elevación de rodillas en paralelas (abdomen)",
+     "nota": "Suspendido con los brazos estirados, subiendo y flexionando las rodillas.",
+     "s": [
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ]
+     ]
+    },
+    {
+     "done": true,
+     "img": "img/mi/20261121_090226.jpg",
+     "kgTxt": "Oblicuos",
+     "n": "Plancha lateral",
+     "s": [
+      [
+       0,
+       30
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       0,
+       30
+      ]
+     ],
+     "srTxt": "4 × 30 s por lado"
+    },
+    {
+     "done": true,
+     "img": "img/rowing_stationary_0.jpg",
+     "kgTxt": "28 paladas/min (≈ 2:36/500 m)",
+     "n": "Remo ergómetro (cardio)",
+     "s": [],
+     "srTxt": "6 min · 1.150 m"
+    }
+   ],
+   "fecha": "2026-11-21",
+   "id": "s20261121cea",
+   "lugar": "CDM Cea Bermúdez",
+   "notas": "Press a 20 kg si te sobra margen; hack a 15 kg por lado; remo ergómetro hasta 8–10 min a 22–24 paladas/min. Hoy hubo mucho empuje y poco tirón: añade remo sentado en polea.",
+   "peso": 76.5,
+   "rpe": 0,
+   "tipo": "pesas",
+   "titulo": "Sesión del sábado",
+   "ts": 1795256700000
+  },
+  {
+   "id": "smwymqeuonvk2",
+   "ts": 1795762678704,
+   "tipo": "pesas",
+   "fecha": "2026-11-27",
+   "dia": "A",
+   "titulo": "Día A",
+   "lugar": "CDM Cea Bermúdez",
+   "duracion": 60,
+   "ex": [
+    {
+     "n": "Dominadas",
+     "s": [
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Press plano con mancuernas",
+     "s": [
+      [
+       17.5,
+       10
+      ],
+      [
+       17.5,
+       8
+      ],
+      [
+       17.5,
+       8
+      ],
+      [
+       17.5,
+       8
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Sentadilla hack",
+     "s": [
+      [
+       30,
+       8
+      ],
+      [
+       30,
+       8
+      ],
+      [
+       30,
+       8
+      ],
+      [
+       30,
+       8
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Extensión de cuádriceps",
+     "s": [
+      [
+       50,
+       12
+      ],
+      [
+       50,
+       12
+      ],
+      [
+       50,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Curl femoral sentado",
+     "s": [
+      [
+       29.5,
+       10
+      ],
+      [
+       29.5,
+       10
+      ],
+      [
+       29.5,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Elevaciones laterales",
+     "s": [
+      [
+       5,
+       12
+      ],
+      [
+       5,
+       12
+      ],
+      [
+       5,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Fondos en máquina asistida",
+     "s": [
+      [
+       76.5,
+       8
+      ],
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       8
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Plancha",
+     "s": [
+      [
+       76.5,
+       40
+      ],
+      [
+       76.5,
+       40
+      ],
+      [
+       76.5,
+       40
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Plancha lateral",
+     "s": [
+      [
+       76.5,
+       30
+      ],
+      [
+       76.5,
+       30
+      ],
+      [
+       76.5,
+       30
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Crunch en polea",
+     "s": [
+      [
+       14,
+       12
+      ],
+      [
+       14,
+       12
+      ],
+      [
+       14,
+       12
+      ]
+     ],
+     "done": true
+    }
+   ],
+   "cardio": 0,
+   "peso": 0,
+   "rpe": 0,
+   "notas": ""
+  },
+  {
+   "id": "smxa6u33zdav6",
+   "ts": 1796461570367,
+   "tipo": "pesas",
+   "fecha": "2026-12-05",
+   "dia": "B",
+   "titulo": "Día B",
+   "lugar": "CDM Cea Bermúdez",
+   "duracion": 81,
+   "ex": [
+    {
+     "n": "Dominadas",
+     "s": [
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ]
+     ],
+     "done": false
+    },
+    {
+     "n": "Press de hombro en máquina",
+     "s": [
+      [
+       29,
+       8
+      ],
+      [
+       29,
+       8
+      ],
+      [
+       29,
+       8
+      ],
+      [
+       29,
+       8
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Pull-through en polea",
+     "s": [
+      [
+       6.5,
+       12
+      ],
+      [
+       6.5,
+       12
+      ],
+      [
+       6.5,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Prensa de piernas",
+     "s": [
+      [
+       70,
+       10
+      ],
+      [
+       70,
+       10
+      ],
+      [
+       70,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Remo con mancuerna a una mano",
+     "s": [
+      [
+       7.5,
+       10
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       12.5,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Curl martillo",
+     "s": [
+      [
+       7.5,
+       10
+      ],
+      [
+       7.5,
+       10
+      ],
+      [
+       7.5,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Gemelos sentado en máquina",
+     "s": [
+      [
+       30,
+       12
+      ],
+      [
+       30,
+       12
+      ],
+      [
+       30,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Elevación de piernas colgado",
+     "s": [
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Giros rusos con disco",
+     "s": [
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Plancha",
+     "s": [
+      [
+       76.5,
+       40
+      ],
+      [
+       76.5,
+       40
+      ]
+     ],
+     "done": false
+    }
+   ],
+   "cardio": 0,
+   "peso": 0,
+   "rpe": 0,
+   "notas": ""
+  },
+  {
+   "id": "smxk7r3v2i4vq",
+   "ts": 1797067772750,
+   "tipo": "pesas",
+   "fecha": "2026-12-12",
+   "dia": "C",
+   "titulo": "Día C",
+   "lugar": "CDM Cea Bermúdez",
+   "duracion": 68,
+   "ex": [
+    {
+     "n": "Dominadas",
+     "s": [
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ]
+     ],
+     "done": false
+    },
+    {
+     "n": "Press inclinado con mancuernas",
+     "s": [
+      [
+       15,
+       10
+      ],
+      [
+       15,
+       10
+      ],
+      [
+       15,
+       10
+      ],
+      [
+       15,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Abductora en máquina",
+     "s": [
+      [
+       41,
+       0
+      ],
+      [
+       41,
+       0
+      ],
+      [
+       41,
+       0
+      ],
+      [
+       41,
+       0
+      ]
+     ],
+     "done": true,
+     "kgTxt": "41 kg",
+     "srTxt": "4 series (repeticiones sin anotar)",
+     "nota": "En lugar del hip thrust."
+    },
+    {
+     "n": "Aductora en máquina",
+     "s": [
+      [
+       41,
+       0
+      ],
+      [
+       41,
+       0
+      ],
+      [
+       41,
+       0
+      ],
+      [
+       41,
+       0
+      ]
+     ],
+     "done": true,
+     "kgTxt": "41 kg",
+     "srTxt": "4 series (repeticiones sin anotar)",
+     "nota": "En lugar del hip thrust."
+    },
+    {
+     "n": "Sentadilla búlgara",
+     "s": [
+      [
+       5,
+       10
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       5,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Extensión de cuádriceps",
+     "s": [
+      [
+       50,
+       13
+      ],
+      [
+       50,
+       13
+      ],
+      [
+       50,
+       13
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Contractora inversa (deltoide posterior)",
+     "s": [
+      [
+       43,
+       10
+      ],
+      [
+       43,
+       10
+      ],
+      [
+       43,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Extensión de tríceps en polea",
+     "s": [
+      [
+       18,
+       10
+      ],
+      [
+       18,
+       10
+      ],
+      [
+       14,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Crunch en el suelo",
+     "s": [
+      [
+       76.5,
+       15
+      ],
+      [
+       76.5,
+       15
+      ],
+      [
+       76.5,
+       15
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Crunch bicicleta",
+     "s": [
+      [
+       0,
+       10
+      ],
+      [
+       0,
+       10
+      ],
+      [
+       0,
+       10
+      ]
+     ],
+     "done": true,
+     "srTxt": "3 × 10 por lado",
+     "nota": "En lugar del leñador en polea."
+    },
+    {
+     "n": "Plancha lateral",
+     "s": [
+      [
+       76.5,
+       30
+      ],
+      [
+       76.5,
+       30
+      ],
+      [
+       76.5,
+       30
+      ]
+     ],
+     "done": true
+    }
+   ],
+   "cardio": 0,
+   "peso": 0,
+   "rpe": 0,
+   "notas": ""
+  },
+  {
+   "id": "smxoyi682jntn",
+   "ts": 1797354570242,
+   "tipo": "pesas",
+   "fecha": "2026-12-15",
+   "dia": "D",
+   "titulo": "Día D",
+   "lugar": "CDM Cea Bermúdez",
+   "duracion": 52,
+   "ex": [
+    {
+     "n": "Dominadas",
+     "s": [
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Aperturas en contractora",
+     "s": [
+      [
+       50,
+       12
+      ],
+      [
+       57,
+       12
+      ],
+      [
+       57,
+       12
+      ],
+      [
+       57,
+       8
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Sentadilla goblet con mancuerna",
+     "s": [
+      [
+       12,
+       10
+      ],
+      [
+       12,
+       10
+      ],
+      [
+       12,
+       8
+      ]
+     ],
+     "done": true,
+     "kgTxt": "Mancuerna de 12 kg",
+     "nota": "En lugar del belt squat."
+    },
+    {
+     "n": "Extensión de cuádriceps",
+     "s": [
+      [
+       50,
+       14
+      ],
+      [
+       50,
+       14
+      ],
+      [
+       50,
+       13
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Hiperextensiones (lumbares y glúteo)",
+     "s": [
+      [
+       76.5,
+       11
+      ],
+      [
+       76.5,
+       11
+      ],
+      [
+       76.5,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Remo sentado en polea",
+     "s": [
+      [
+       32,
+       10
+      ],
+      [
+       32,
+       10
+      ],
+      [
+       32,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Curl con barra",
+     "s": [
+      [
+       25,
+       10
+      ],
+      [
+       25,
+       10
+      ],
+      [
+       25,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Crunch en el suelo",
+     "s": [
+      [
+       0,
+       15
+      ],
+      [
+       0,
+       15
+      ],
+      [
+       0,
+       15
+      ]
+     ],
+     "done": true,
+     "nota": "En lugar de la rueda abdominal."
+    },
+    {
+     "n": "Plancha lateral",
+     "s": [
+      [
+       0,
+       30
+      ],
+      [
+       0,
+       30
+      ],
+      [
+       0,
+       30
+      ]
+     ],
+     "done": true,
+     "srTxt": "3 × 30 s",
+     "nota": "En lugar del crunch oblicuo."
+    },
+    {
+     "n": "Plancha",
+     "s": [
+      [
+       76.5,
+       40
+      ],
+      [
+       76.5,
+       40
+      ],
+      [
+       76.5,
+       40
+      ]
+     ],
+     "done": true
+    }
+   ],
+   "cardio": 0,
+   "peso": 0,
+   "rpe": 0,
+   "notas": ""
+  },
+  {
+   "id": "smxr7roou0ge5",
+   "ts": 1797491062974,
+   "tipo": "pesas",
+   "fecha": "2026-12-17",
+   "dia": "A",
+   "titulo": "Día A",
+   "lugar": "CDM Cea Bermúdez",
+   "duracion": 49,
+   "ex": [
+    {
+     "n": "Dominadas",
+     "s": [
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ],
+      [
+       76.5,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Press plano con mancuernas",
+     "s": [
+      [
+       15,
+       10
+      ],
+      [
+       17.5,
+       9
+      ],
+      [
+       17.5,
+       9
+      ],
+      [
+       17.5,
+       9
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Sentadilla hack",
+     "s": [
+      [
+       30,
+       9
+      ],
+      [
+       30,
+       9
+      ],
+      [
+       30,
+       9
+      ],
+      [
+       30,
+       9
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Curl femoral sentado",
+     "s": [
+      [
+       29.5,
+       11
+      ],
+      [
+       36,
+       11
+      ],
+      [
+       36,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Elevaciones laterales",
+     "s": [
+      [
+       5,
+       13
+      ],
+      [
+       5,
+       13
+      ],
+      [
+       5,
+       13
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Fondos en máquina asistida",
+     "s": [
+      [
+       76.5,
+       9
+      ],
+      [
+       76.5,
+       9
+      ],
+      [
+       76.5,
+       9
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Plancha",
+     "s": [
+      [
+       76.5,
+       40
+      ],
+      [
+       76.5,
+       40
+      ],
+      [
+       76.5,
+       40
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Plancha lateral",
+     "s": [
+      [
+       76.5,
+       30
+      ],
+      [
+       76.5,
+       30
+      ],
+      [
+       76.5,
+       30
+      ]
+     ],
+     "done": true
+    }
+   ],
+   "cardio": 0,
+   "peso": 0,
+   "rpe": 0,
+   "notas": ""
+  },
+  {
+   "id": "smxvoj4gnui2i",
+   "ts": 1797761081687,
+   "tipo": "pesas",
+   "fecha": "2026-12-20",
+   "dia": "B",
+   "titulo": "Día B",
+   "lugar": "CDM Cea Bermúdez",
+   "duracion": 80,
+   "ex": [
+    {
+     "n": "Dominadas",
+     "s": [
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       11
+      ],
+      [
+       76.5,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Press de hombro en máquina",
+     "s": [
+      [
+       30,
+       9
+      ],
+      [
+       30,
+       9
+      ],
+      [
+       30,
+       9
+      ],
+      [
+       30,
+       9
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Peso muerto rumano con mancuernas",
+     "s": [
+      [
+       10,
+       10
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       10,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Prensa de piernas",
+     "s": [
+      [
+       90,
+       10
+      ],
+      [
+       90,
+       10
+      ],
+      [
+       90,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Remo con mancuerna a una mano",
+     "s": [
+      [
+       7.5,
+       11
+      ],
+      [
+       12.5,
+       11
+      ],
+      [
+       12.5,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Curl martillo",
+     "s": [
+      [
+       7.5,
+       11
+      ],
+      [
+       7.5,
+       11
+      ],
+      [
+       7.5,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Gemelos sentado en máquina",
+     "s": [
+      [
+       30,
+       13
+      ],
+      [
+       30,
+       13
+      ],
+      [
+       30,
+       13
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Elevación de piernas colgado",
+     "s": [
+      [
+       76.5,
+       11
+      ],
+      [
+       76.5,
+       11
+      ],
+      [
+       76.5,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Inclinaciones laterales con mancuerna",
+     "s": [
+      [
+       15,
+       12
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Plancha",
+     "s": [
+      [
+       76.5,
+       40
+      ],
+      [
+       76.5,
+       40
+      ],
+      [
+       76.5,
+       40
+      ]
+     ],
+     "done": true
+    }
+   ],
+   "cardio": 6,
+   "peso": 0,
+   "rpe": 0,
+   "notas": ""
+  },
+  {
+   "id": "smxyitfjybgs9",
+   "ts": 1797932883454,
+   "tipo": "pesas",
+   "fecha": "2026-12-22",
+   "dia": "C",
+   "titulo": "Día C",
+   "lugar": "CDM Cea Bermúdez",
+   "duracion": 70,
+   "ex": [
+    {
+     "n": "Dominadas",
+     "s": [
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Press inclinado con mancuernas",
+     "s": [
+      [
+       17.5,
+       11
+      ],
+      [
+       17.5,
+       8
+      ],
+      [
+       17.5,
+       8
+      ],
+      [
+       17.5,
+       8
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Abductora en máquina",
+     "s": [
+      [
+       49,
+       12
+      ],
+      [
+       49,
+       12
+      ],
+      [
+       49,
+       12
+      ],
+      [
+       49,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Aductora en máquina",
+     "s": [
+      [
+       49,
+       12
+      ],
+      [
+       49,
+       12
+      ],
+      [
+       49,
+       12
+      ],
+      [
+       49,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Sentadilla búlgara",
+     "s": [
+      [
+       7.5,
+       10
+      ],
+      [
+       7.5,
+       10
+      ],
+      [
+       7.5,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Extensión de cuádriceps",
+     "s": [
+      [
+       50,
+       14
+      ],
+      [
+       50,
+       14
+      ],
+      [
+       50,
+       14
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Contractora inversa (deltoide posterior)",
+     "s": [
+      [
+       43,
+       11
+      ],
+      [
+       43,
+       11
+      ],
+      [
+       43,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Extensión de tríceps en polea",
+     "s": [
+      [
+       18,
+       11
+      ],
+      [
+       18,
+       11
+      ],
+      [
+       18,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Crunch en el suelo",
+     "s": [
+      [
+       76.5,
+       16
+      ],
+      [
+       76.5,
+       16
+      ],
+      [
+       76.5,
+       16
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Crunch bicicleta",
+     "s": [
+      [
+       0,
+       10
+      ],
+      [
+       0,
+       10
+      ],
+      [
+       0,
+       10
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Plancha lateral",
+     "s": [
+      [
+       76.5,
+       30
+      ],
+      [
+       76.5,
+       30
+      ],
+      [
+       76.5,
+       30
+      ]
+     ],
+     "done": true
+    }
+   ],
+   "cardio": 0,
+   "peso": 0,
+   "rpe": 0,
+   "notas": ""
+  },
+  {
+   "id": "smy1h2qow39rf",
+   "ts": 1798111357088,
+   "tipo": "pesas",
+   "fecha": "2026-12-24",
+   "dia": "D",
+   "titulo": "Día D",
+   "lugar": "CDM Cea Bermúdez",
+   "duracion": 60,
+   "ex": [
+    {
+     "n": "Dominadas",
+     "s": [
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       12
+      ],
+      [
+       76.5,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Aperturas en contractora",
+     "s": [
+      [
+       57,
+       12
+      ],
+      [
+       57,
+       12
+      ],
+      [
+       57,
+       12
+      ],
+      [
+       57,
+       0
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Sentadilla goblet con mancuerna",
+     "s": [
+      [
+       0,
+       12
+      ],
+      [
+       0,
+       12
+      ],
+      [
+       0,
+       12
+      ]
+     ],
+     "done": true,
+     "kgTxt": "Sin peso"
+    },
+    {
+     "n": "Extensión de cuádriceps",
+     "s": [
+      [
+       50,
+       15
+      ],
+      [
+       55,
+       15
+      ],
+      [
+       50,
+       15
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Hiperextensiones (lumbares y glúteo)",
+     "s": [
+      [
+       86,
+       12
+      ],
+      [
+       86,
+       12
+      ],
+      [
+       86,
+       12
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Remo sentado en polea",
+     "s": [
+      [
+       32,
+       11
+      ],
+      [
+       38,
+       11
+      ],
+      [
+       38,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Curl con barra",
+     "s": [
+      [
+       20,
+       11
+      ],
+      [
+       20,
+       11
+      ],
+      [
+       20,
+       11
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Crunch en el suelo",
+     "s": [
+      [
+       76.5,
+       15
+      ],
+      [
+       76.5,
+       15
+      ],
+      [
+       76.5,
+       15
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Crunch oblicuo en el suelo",
+     "s": [
+      [
+       76.5,
+       15
+      ],
+      [
+       76.5,
+       15
+      ],
+      [
+       76.5,
+       15
+      ]
+     ],
+     "done": true
+    },
+    {
+     "n": "Plancha",
+     "s": [
+      [
+       76.5,
+       40
+      ],
+      [
+       76.5,
+       40
+      ]
+     ],
+     "done": true
+    }
+   ],
+   "cardio": 0,
+   "peso": 0,
+   "rpe": 0,
+   "notas": ""
+  }
+ ]
+}
